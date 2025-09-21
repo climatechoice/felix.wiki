@@ -70,7 +70,7 @@ In the previous Figure, the structure of the inputs.csv file is shown, where eac
 | `enabled value`          | Numeric value                                                                                                          | The value when this switch is enabled.                                                                                                                                  |
 | `disabled value`         | Numeric value                                                                                                          | The value when this switch is disabled.                                                                                                                                 |
 
-\* All these have been introduced as additional columns by extending the functionality of the @sdeverywhere/plugin-config, allowing the package to support a much wider range of configurations.
+\* All these have been introduced as additional columns by extending the functionality of the @sdeverywhere/plugin-config, allowing the package to support a much wider range of configurations. See https://www.npmjs.com/package/@fmard/felix-plugin-config
 
 Similarly to inputs.csv, the graphs.csv file defines the structure for graph instances. Each row represents a different graph instance, with columns describing its characteristics, as outlined in Table 3. 
 
@@ -99,4 +99,4 @@ Similarly to inputs.csv, the graphs.csv file defines the structure for graph ins
 | `Plot Colors (1-15)`      | `maroon`, `green`, `red`, `olive`, etc.                                                            | The colors used for the graph.                                                                                                                               |
 | `Plot Sources (1-15)`     | `"Ref"` or left blank                                                                              | Whether this variable should render as a reference line (Business As Usual scenario).                                                                        |
 
-\* All these have been introduced as additional columns by extending the functionality of the @sdeverywhere/plugin-config, allowing the package to support a much wider range of configurations.
+\* All these have been introduced as additional columns by extending the functionality of the @sdeverywhere/plugin-config, allowing the package to support a much wider range of configurations. See https://www.npmjs.com/package/@fmard/felix-plugin-config
