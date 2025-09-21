@@ -1,3 +1,5 @@
+The workflow for developing FeliX ISE was significantly streamlined by utilizing the [SDEverywhere](https://github.com/climateinteractive/SDEverywhere) toolchain. SDEverywhere is a Vensim transpiler, which facilitates the integration of System Dynamics models into a web-based environment.  
+
 ## SDEverywhere packages used
 
 At the core of the application lies the FeliX IAM, a System Dynamics model initially developed in Vensim. Using SDEverywhere, the model is transpiled into WebAssembly (Wasm), a low-level binary format optimized for near-native execution speed in browsers.  Table 1 below lists all SDEverywhere packages required for the application. 
