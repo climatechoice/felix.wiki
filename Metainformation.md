@@ -3,7 +3,7 @@ Meta information is available for input and output variables, in the form of bot
 ### (1) Information Tooltips 
 The short descriptions in information tooltips (or “Info Tooltips”) are used to provide quick explanations on an Input or Graph Element. These short descriptions are defined inside the inputs.csv file. When the user hovers his mouse over the “i” icon, a tooltip appears, as seen in the Figure below.
 
-<img alt="image" src="https://github.com/user-attachments/assets/0ca4ac96-8cc1-48f8-9272-a626b9e3d81d" />
+<img width=400  alt="image" src="https://github.com/user-attachments/assets/0ca4ac96-8cc1-48f8-9272-a626b9e3d81d" />
 
 ### (2) Markdown files 
 The more extended descriptions contained in markdown files are used to enhance credibility and transparency by incorporating information on data sources, limitations, uncertainties, and underlying assumptions. 
