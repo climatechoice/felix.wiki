@@ -1,3 +1,10 @@
-Welcome to the felix wiki!
+# FeliX ISE Wiki
 
-Detailed documentation of the FeliX ISE will soon be added inside here.
+Welcome to the FeliX ISE wiki!
+
+## Documentation for Users
+- [Utilizing SDEverywhere](https://github.com/climatechoice/felix/wiki/Utilizing-SDEverywhere)
+- [Metainformation](https://github.com/climatechoice/felix/wiki/Metainformation)
+
+## Documentation for Contributors
+- [Contributor Guide](https://github.com/climatechoice/felix/wiki/Contributor-Guide)
